@@ -1,6 +1,6 @@
 # Foodsite
 
-Simple Python/Django food ordering website built as a web development learning project.
+Python/Django food ordering website.
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-Web-092E20?logo=django&logoColor=white)
